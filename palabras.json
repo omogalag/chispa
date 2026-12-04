@@ -1,0 +1,3721 @@
+{
+  "Personajes": [
+    {
+      "texto": "sepulturero",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "payaso",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "dentista",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "taxidermista",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "monja",
+      "modos": []
+    },
+    {
+      "texto": "carnicero",
+      "modos": [
+        "Humor negro",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "mimo",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "adivino",
+      "modos": []
+    },
+    {
+      "texto": "vigilante",
+      "modos": []
+    },
+    {
+      "texto": "embalsamador",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "verdugo",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "enterrador",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "dictador",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "mago",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "hipnotizador",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "predicador",
+      "modos": []
+    },
+    {
+      "texto": "obispo",
+      "modos": []
+    },
+    {
+      "texto": "peluquero",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "cobrador",
+      "modos": []
+    },
+    {
+      "texto": "ventrílocuo",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "zombi",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "vampiro",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "fantasma",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "esqueleto",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "momia",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "demonio",
+      "modos": [
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "exorcista",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "bruja",
+      "modos": [
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "mutante",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "extraterrestre",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "forense",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "cirujano",
+      "modos": [
+        "Humor negro",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "bufón",
+      "modos": []
+    },
+    {
+      "texto": "enfermero",
+      "modos": []
+    },
+    {
+      "texto": "farmacéutico",
+      "modos": []
+    },
+    {
+      "texto": "borracho",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "burócrata",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "oficinista",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "notario",
+      "modos": []
+    },
+    {
+      "texto": "vendedor",
+      "modos": []
+    },
+    {
+      "texto": "domador",
+      "modos": []
+    },
+    {
+      "texto": "equilibrista",
+      "modos": []
+    },
+    {
+      "texto": "acróbata",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "contorsionista",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "malabarista",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "detective",
+      "modos": []
+    },
+    {
+      "texto": "espía",
+      "modos": []
+    },
+    {
+      "texto": "ladrón",
+      "modos": []
+    },
+    {
+      "texto": "estafador",
+      "modos": []
+    },
+    {
+      "texto": "contrabandista",
+      "modos": []
+    },
+    {
+      "texto": "náufrago",
+      "modos": []
+    },
+    {
+      "texto": "pirata",
+      "modos": []
+    },
+    {
+      "texto": "marinero",
+      "modos": []
+    },
+    {
+      "texto": "buzo",
+      "modos": []
+    },
+    {
+      "texto": "pescador",
+      "modos": []
+    },
+    {
+      "texto": "astronauta",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "científico",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "inventor",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "robot",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "cíclope",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "caníbal",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "monstruo",
+      "modos": [
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "hombre lobo",
+      "modos": [
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "ogro",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "jorobado",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "fisicoculturista",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "luchador",
+      "modos": []
+    },
+    {
+      "texto": "boxeador",
+      "modos": []
+    },
+    {
+      "texto": "árbitro",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "entrenador",
+      "modos": []
+    },
+    {
+      "texto": "modelo",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "influencer",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "paparazzi",
+      "modos": []
+    },
+    {
+      "texto": "presentador",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "político",
+      "modos": [
+        "Humor negro",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "gurú",
+      "modos": []
+    },
+    {
+      "texto": "mentalista",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "alquimista",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "profeta",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "chamán",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "mendigo",
+      "modos": []
+    },
+    {
+      "texto": "vagabundo",
+      "modos": []
+    },
+    {
+      "texto": "fugitivo",
+      "modos": []
+    },
+    {
+      "texto": "prisionero",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "carcelero",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "plomero",
+      "modos": []
+    },
+    {
+      "texto": "basurero",
+      "modos": []
+    },
+    {
+      "texto": "fumigador",
+      "modos": []
+    },
+    {
+      "texto": "deshollinador",
+      "modos": []
+    },
+    {
+      "texto": "limpiavidrios",
+      "modos": []
+    },
+    {
+      "texto": "maniquí",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "espantapájaros",
+      "modos": [
+        "Macabro",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "estatua viviente",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "títere",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "marioneta",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "mesero",
+      "modos": []
+    },
+    {
+      "texto": "cocinero",
+      "modos": []
+    },
+    {
+      "texto": "inspector sanitario",
+      "modos": []
+    },
+    {
+      "texto": "afinador",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "charlatán",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    }
+  ],
+  "Animales": [
+    {
+      "texto": "hiena",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "rata",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "cucaracha",
+      "modos": [
+        "Humor negro",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "paloma",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "buitre",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "cerdo",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "sapo",
+      "modos": [
+        "Humor negro",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "murciélago",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "pavo",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "gallina",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "pez globo",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "anguila",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "gusano",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "caniche",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "perro salchicha",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "chihuahua",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "bulldog",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "gato esfinge",
+      "modos": []
+    },
+    {
+      "texto": "zarigüeya",
+      "modos": []
+    },
+    {
+      "texto": "mapache",
+      "modos": []
+    },
+    {
+      "texto": "babosa",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "caracol",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "lombriz",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "sanguijuela",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "ciempiés",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "milpiés",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "garrapata",
+      "modos": [
+        "Humor negro",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "pulga",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "piojo",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "chinche",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "mosca",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "mosquito",
+      "modos": []
+    },
+    {
+      "texto": "tábano",
+      "modos": []
+    },
+    {
+      "texto": "avispa",
+      "modos": []
+    },
+    {
+      "texto": "escarabajo pelotero",
+      "modos": [
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "escarabajo rinoceronte",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "mantis religiosa",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "polilla",
+      "modos": []
+    },
+    {
+      "texto": "termita",
+      "modos": []
+    },
+    {
+      "texto": "tijereta",
+      "modos": []
+    },
+    {
+      "texto": "araña",
+      "modos": [
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "tarántula",
+      "modos": [
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "escorpión",
+      "modos": []
+    },
+    {
+      "texto": "cangrejo",
+      "modos": []
+    },
+    {
+      "texto": "langosta",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "camarón",
+      "modos": []
+    },
+    {
+      "texto": "pulpo",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "calamar",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "medusa",
+      "modos": [
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "pepino de mar",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "morsa",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "foca",
+      "modos": []
+    },
+    {
+      "texto": "manatí",
+      "modos": []
+    },
+    {
+      "texto": "elefante marino",
+      "modos": []
+    },
+    {
+      "texto": "ornitorrinco",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "hipopótamo",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "rinoceronte",
+      "modos": []
+    },
+    {
+      "texto": "elefante",
+      "modos": []
+    },
+    {
+      "texto": "jabalí",
+      "modos": []
+    },
+    {
+      "texto": "tapir",
+      "modos": []
+    },
+    {
+      "texto": "burro",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "mula",
+      "modos": []
+    },
+    {
+      "texto": "cabra",
+      "modos": []
+    },
+    {
+      "texto": "oveja",
+      "modos": []
+    },
+    {
+      "texto": "llama",
+      "modos": []
+    },
+    {
+      "texto": "alpaca",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "camello",
+      "modos": []
+    },
+    {
+      "texto": "dromedario",
+      "modos": []
+    },
+    {
+      "texto": "avestruz",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "emú",
+      "modos": []
+    },
+    {
+      "texto": "flamenco",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "pelícano",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "tucán",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "cuervo",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "gallinazo",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "pingüino",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "gaviota",
+      "modos": []
+    },
+    {
+      "texto": "pato",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "ganso",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "cigüeña",
+      "modos": []
+    },
+    {
+      "texto": "babuino",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "mandril",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "gorila",
+      "modos": []
+    },
+    {
+      "texto": "chimpancé",
+      "modos": []
+    },
+    {
+      "texto": "orangután",
+      "modos": []
+    },
+    {
+      "texto": "perezoso",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "oso hormiguero",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "armadillo",
+      "modos": []
+    },
+    {
+      "texto": "puercoespín",
+      "modos": []
+    },
+    {
+      "texto": "topo",
+      "modos": []
+    },
+    {
+      "texto": "hurón",
+      "modos": []
+    },
+    {
+      "texto": "comadreja",
+      "modos": []
+    },
+    {
+      "texto": "mofeta",
+      "modos": []
+    },
+    {
+      "texto": "tejón",
+      "modos": []
+    },
+    {
+      "texto": "castor",
+      "modos": []
+    },
+    {
+      "texto": "iguana",
+      "modos": []
+    },
+    {
+      "texto": "camaleón",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "cocodrilo",
+      "modos": []
+    },
+    {
+      "texto": "tortuga",
+      "modos": [
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "dragón de komodo",
+      "modos": []
+    }
+  ],
+  "Objetos": [
+    {
+      "texto": "ataúd",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "urna funeraria",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "dentadura postiza",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "jeringa",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "bisturí",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "prótesis",
+      "modos": [
+        "Humor negro",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "ojo de vidrio",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "peluca",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "tupé",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "corsé",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "pañal",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "calzoncillos",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "medias rotas",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "chanclas",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "tacones",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "inodoro",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "orinal",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "escobilla de baño",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "papel higiénico",
+      "modos": []
+    },
+    {
+      "texto": "destapador",
+      "modos": []
+    },
+    {
+      "texto": "sopapa",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "desodorante",
+      "modos": []
+    },
+    {
+      "texto": "cepillo de dientes",
+      "modos": []
+    },
+    {
+      "texto": "hilo dental",
+      "modos": []
+    },
+    {
+      "texto": "enjuague bucal",
+      "modos": []
+    },
+    {
+      "texto": "licuadora",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "tostadora",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "freidora",
+      "modos": []
+    },
+    {
+      "texto": "olla a presión",
+      "modos": []
+    },
+    {
+      "texto": "rallador",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "embudo",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "cucharón",
+      "modos": []
+    },
+    {
+      "texto": "abrelatas",
+      "modos": []
+    },
+    {
+      "texto": "rodillo",
+      "modos": []
+    },
+    {
+      "texto": "colador",
+      "modos": []
+    },
+    {
+      "texto": "salchicha",
+      "modos": [
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "mortadela",
+      "modos": [
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "gelatina",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "huevo podrido",
+      "modos": [
+        "Humor negro",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "lata de sardinas",
+      "modos": []
+    },
+    {
+      "texto": "pollo de goma",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "nariz de payaso",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "globo desinflado",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "confeti",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "matasuegras",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "trompeta",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "acordeón",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "platillos",
+      "modos": []
+    },
+    {
+      "texto": "maracas",
+      "modos": []
+    },
+    {
+      "texto": "kazoo",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "pala",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "pico",
+      "modos": []
+    },
+    {
+      "texto": "martillo",
+      "modos": []
+    },
+    {
+      "texto": "serrucho",
+      "modos": []
+    },
+    {
+      "texto": "motosierra",
+      "modos": []
+    },
+    {
+      "texto": "guillotina",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "cepo",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "grilletes",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "cadena",
+      "modos": [
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "jaula",
+      "modos": []
+    },
+    {
+      "texto": "trampa para ratones",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "matamoscas",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "insecticida",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "papel atrapamoscas",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "aspiradora",
+      "modos": []
+    },
+    {
+      "texto": "escoba",
+      "modos": []
+    },
+    {
+      "texto": "trapeador",
+      "modos": []
+    },
+    {
+      "texto": "cubeta",
+      "modos": []
+    },
+    {
+      "texto": "bolsa de basura",
+      "modos": [
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "contenedor",
+      "modos": []
+    },
+    {
+      "texto": "muleta",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "silla de ruedas",
+      "modos": []
+    },
+    {
+      "texto": "camilla",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "termómetro",
+      "modos": []
+    },
+    {
+      "texto": "estetoscopio",
+      "modos": []
+    },
+    {
+      "texto": "máscara de oxígeno",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "desfibrilador",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "bolsa de suero",
+      "modos": [
+        "Humor negro",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "férula",
+      "modos": []
+    },
+    {
+      "texto": "vendaje",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "maniquí de costura",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "muñeca inflable",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "títere de calcetín",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "caballo de madera",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "caja de sorpresas",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "trofeo",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "medalla",
+      "modos": []
+    },
+    {
+      "texto": "corona",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "cetro",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "banda presidencial",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "paraguas roto",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "ventilador",
+      "modos": []
+    },
+    {
+      "texto": "reloj cucú",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "teléfono antiguo",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "máquina de escribir",
+      "modos": []
+    },
+    {
+      "texto": "lápida",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "corona funeraria",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "crucifijo",
+      "modos": [
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "bola de cristal",
+      "modos": [
+        "Macabro",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "espejo deformante",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    }
+  ],
+  "Adjetivos": [
+    {
+      "texto": "ebrio",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "baboso",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "bizco",
+      "modos": [
+        "Humor negro",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "inflado",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "flácido",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "solemne",
+      "modos": [
+        "Humor negro",
+        "Ridículo",
+        "Macabro",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "cochambroso",
+      "modos": []
+    },
+    {
+      "texto": "paranoico",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "tieso",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "pegajoso",
+      "modos": [
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "presumido",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "famélico",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "histérico",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "torcido",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "pringoso",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "mórbido",
+      "modos": [
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "ridículo",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "tembloroso",
+      "modos": []
+    },
+    {
+      "texto": "arrogante",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "descompuesto",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "raquítico",
+      "modos": [
+        "Ridículo",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "rechoncho",
+      "modos": [
+        "Ridículo",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "peludo",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "lampiño",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "sudoroso",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "grasiento",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "viscoso",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "escamoso",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "arrugado",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "verrugoso",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "desdentado",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "desgreñado",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "calvo",
+      "modos": [
+        "Ridículo",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "bigotudo",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "patilludo",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "orejón",
+      "modos": [
+        "Ridículo",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "narigón",
+      "modos": [
+        "Ridículo",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "cabezón",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "barrigón",
+      "modos": [
+        "Ridículo",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "patizambo",
+      "modos": [
+        "Ridículo",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "encorvado",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "esquelético",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "musculoso",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "diminuto",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "gigantesco",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "putrefacto",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "momificado",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "disecado",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "chamuscado",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "carbonizado",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "mugriento",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "maloliente",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "mohoso",
+      "modos": [
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "oxidado",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "polvoriento",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "hinchado",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "desinflado",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "gelatinoso",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "blandengue",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "quebradizo",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "lúgubre",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "siniestro",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "macabro",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "grotesco",
+      "modos": [
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "decrépito",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "vanidoso",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "pretencioso",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "pedante",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "ceremonioso",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "extravagante",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "cobarde",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "asustadizo",
+      "modos": []
+    },
+    {
+      "texto": "llorón",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "quejumbroso",
+      "modos": []
+    },
+    {
+      "texto": "malhumorado",
+      "modos": []
+    },
+    {
+      "texto": "furioso",
+      "modos": []
+    },
+    {
+      "texto": "resentido",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "envidioso",
+      "modos": []
+    },
+    {
+      "texto": "desconfiado",
+      "modos": []
+    },
+    {
+      "texto": "obsesivo",
+      "modos": []
+    },
+    {
+      "texto": "despistado",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "ingenuo",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "torpe",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "desorientado",
+      "modos": []
+    },
+    {
+      "texto": "atolondrado",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "melancólico",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "apático",
+      "modos": []
+    },
+    {
+      "texto": "deprimido",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "nostálgico",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "aburrido",
+      "modos": []
+    },
+    {
+      "texto": "eufórico",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "sonriente",
+      "modos": []
+    },
+    {
+      "texto": "optimista",
+      "modos": []
+    },
+    {
+      "texto": "entusiasta",
+      "modos": []
+    },
+    {
+      "texto": "coqueto",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "hambriento",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "indigesto",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "estreñido",
+      "modos": [
+        "Ridículo",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "flatulento",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "sonámbulo",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    }
+  ],
+  "Lugares": [
+    {
+      "texto": "cementerio",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "funeraria",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "morgue",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "crematorio",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "mausoleo",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "cripta",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "catacumbas",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "fosa común",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "velorio",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "sala de autopsias",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "consultorio dental",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "quirófano",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "hospital",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "sala de espera",
+      "modos": [
+        "Humor negro",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "farmacia",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "laboratorio",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "banco de sangre",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "ambulancia",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "enfermería",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "sala de urgencias",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "baño público",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Macabro",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "letrina",
+      "modos": [
+        "Ridículo",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "alcantarilla",
+      "modos": [
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "ducha comunal",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "vestuario",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "matadero",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "carnicería",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "pescadería",
+      "modos": []
+    },
+    {
+      "texto": "mercado de pulgas",
+      "modos": []
+    },
+    {
+      "texto": "supermercado",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "basurero",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "vertedero",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "chatarrería",
+      "modos": []
+    },
+    {
+      "texto": "planta de reciclaje",
+      "modos": []
+    },
+    {
+      "texto": "desguace",
+      "modos": []
+    },
+    {
+      "texto": "circo abandonado",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "parque de diversiones",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "carrusel",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "casa del terror",
+      "modos": [
+        "Ridículo",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "feria ambulante",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "zoológico",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "acuario",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "granja",
+      "modos": []
+    },
+    {
+      "texto": "gallinero",
+      "modos": [
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "pocilga",
+      "modos": [
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "perrera",
+      "modos": []
+    },
+    {
+      "texto": "tienda de mascotas",
+      "modos": []
+    },
+    {
+      "texto": "establo",
+      "modos": []
+    },
+    {
+      "texto": "criadero",
+      "modos": []
+    },
+    {
+      "texto": "pantano",
+      "modos": [
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "motel barato",
+      "modos": []
+    },
+    {
+      "texto": "hotel decadente",
+      "modos": [
+        "Humor negro",
+        "Ridículo",
+        "Macabro",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "pensión",
+      "modos": []
+    },
+    {
+      "texto": "habitación de hotel",
+      "modos": []
+    },
+    {
+      "texto": "recepción",
+      "modos": []
+    },
+    {
+      "texto": "ascensor averiado",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "escalera eléctrica",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "parqueadero",
+      "modos": []
+    },
+    {
+      "texto": "túnel",
+      "modos": [
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "sótano inundado",
+      "modos": [
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "azotea",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "callejón",
+      "modos": []
+    },
+    {
+      "texto": "estación de servicio",
+      "modos": []
+    },
+    {
+      "texto": "terminal de buses",
+      "modos": []
+    },
+    {
+      "texto": "vagón de tren",
+      "modos": []
+    },
+    {
+      "texto": "peluquería",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "barbería",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "salón de belleza",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "sauna",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "gimnasio",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "oficina",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "juzgado",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "comisaría",
+      "modos": []
+    },
+    {
+      "texto": "prisión",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "sala de interrogatorios",
+      "modos": [
+        "Humor negro"
+      ]
+    },
+    {
+      "texto": "iglesia",
+      "modos": []
+    },
+    {
+      "texto": "confesionario",
+      "modos": [
+        "Macabro",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "convento",
+      "modos": [
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "sacristía",
+      "modos": []
+    },
+    {
+      "texto": "monasterio",
+      "modos": [
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "restaurante",
+      "modos": []
+    },
+    {
+      "texto": "cocina industrial",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "bufé",
+      "modos": []
+    },
+    {
+      "texto": "cafetería",
+      "modos": []
+    },
+    {
+      "texto": "bar de mala muerte",
+      "modos": [
+        "Humor negro",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "discoteca vacía",
+      "modos": []
+    },
+    {
+      "texto": "karaoke",
+      "modos": [
+        "Ridículo",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "salón de baile",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "escenario",
+      "modos": [
+        "Ridículo",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "camerino",
+      "modos": []
+    },
+    {
+      "texto": "lavandería",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "tintorería",
+      "modos": []
+    },
+    {
+      "texto": "tienda de segunda mano",
+      "modos": []
+    },
+    {
+      "texto": "casa de empeño",
+      "modos": []
+    },
+    {
+      "texto": "bodega",
+      "modos": []
+    },
+    {
+      "texto": "búnker",
+      "modos": [
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "fábrica abandonada",
+      "modos": [
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "nave espacial",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "isla desierta",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "campo nudista",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    }
+  ],
+  "Acciones": [
+    {
+      "texto": "vomitar",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "husmear",
+      "modos": []
+    },
+    {
+      "texto": "arrastrar",
+      "modos": []
+    },
+    {
+      "texto": "posar",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "masticar",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "desenterrar",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "perseguir",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "lamer",
+      "modos": [
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "tropezar",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "acechar",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "llorar",
+      "modos": []
+    },
+    {
+      "texto": "desfilar",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "robar",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "inflar",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "esconder",
+      "modos": [
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "rezar",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "discutir",
+      "modos": []
+    },
+    {
+      "texto": "aplastar",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "suplicar",
+      "modos": [
+        "Humor negro",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "desmayarse",
+      "modos": [
+        "Humor negro",
+        "Ridículo",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "estornudar",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "eructar",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "bostezar",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "roncar",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "babear",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "escupir",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "regurgitar",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "atragantarse",
+      "modos": [
+        "Humor negro",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "toser",
+      "modos": []
+    },
+    {
+      "texto": "jadear",
+      "modos": []
+    },
+    {
+      "texto": "rascarse",
+      "modos": [
+        "Ridículo",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "depilarse",
+      "modos": [
+        "Ridículo",
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "afeitarse",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "maquillarse",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "perfumarse",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "desnudarse",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "disfrazarse",
+      "modos": [
+        "Ridículo",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "contorsionarse",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "retorcerse",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "encogerse",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "tambalearse",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "resbalar",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "gatear",
+      "modos": [
+        "Ridículo",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "reptar",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "cojear",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "bailar",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "zapatear",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "cantar",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "silbar",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "aplaudir",
+      "modos": [
+        "Ridículo"
+      ]
+    },
+    {
+      "texto": "olfatear",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "mordisquear",
+      "modos": [
+        "Grotesco",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "devorar",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "succionar",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "sorber",
+      "modos": []
+    },
+    {
+      "texto": "estrujar",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "exprimir",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "triturar",
+      "modos": [
+        "Humor negro",
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "licuar",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "amasar",
+      "modos": []
+    },
+    {
+      "texto": "embalsamar",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "disecar",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "momificar",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "resucitar",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "exorcizar",
+      "modos": [
+        "Humor negro",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "hipnotizar",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "levitar",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "teletransportarse",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "mutar",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "derretirse",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "desinflarse",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "hincharse",
+      "modos": [
+        "Grotesco",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "descomponerse",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "oxidarse",
+      "modos": [
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "petrificarse",
+      "modos": [
+        "Macabro",
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "apestar",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "gotear",
+      "modos": [
+        "Grotesco"
+      ]
+    },
+    {
+      "texto": "supurar",
+      "modos": [
+        "Humor negro",
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "fermentar",
+      "modos": [
+        "Grotesco",
+        "Surrealismo"
+      ]
+    },
+    {
+      "texto": "coagularse",
+      "modos": [
+        "Grotesco",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "espiar",
+      "modos": []
+    },
+    {
+      "texto": "chantajear",
+      "modos": []
+    },
+    {
+      "texto": "sobornar",
+      "modos": []
+    },
+    {
+      "texto": "estafar",
+      "modos": []
+    },
+    {
+      "texto": "confesar",
+      "modos": [
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "arrodillarse",
+      "modos": [
+        "Surrealismo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "reverenciar",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "presumir",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "coquetear",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "alardear",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "coleccionar",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "clasificar",
+      "modos": []
+    },
+    {
+      "texto": "inspeccionar",
+      "modos": []
+    },
+    {
+      "texto": "subastar",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "regatear",
+      "modos": [
+        "Humor negro",
+        "Macabro"
+      ]
+    },
+    {
+      "texto": "enterrar",
+      "modos": []
+    },
+    {
+      "texto": "remendar",
+      "modos": [
+        "Absurdo"
+      ]
+    },
+    {
+      "texto": "desatascar",
+      "modos": []
+    },
+    {
+      "texto": "fumigar",
+      "modos": []
+    },
+    {
+      "texto": "ordeñar",
+      "modos": [
+        "Ridículo",
+        "Absurdo"
+      ]
+    }
+  ]
+}
